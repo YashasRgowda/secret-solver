@@ -1,0 +1,18 @@
+{
+  "name": "secret-solver",
+  "version": "1.0.0",
+  "description": "Polynomial secret sharing solver using Lagrange interpolation",
+  "main": "SecretSolver.js",
+  "scripts": {
+    "start": "node SecretSolver.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "polynomial",
+    "lagrange",
+    "interpolation",
+    "cryptography"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
